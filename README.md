@@ -1,6 +1,6 @@
 # wp-cli-grok
 
-**Beta.** These tools were built and tested on one WordPress site. Commands, output and file locations may change, and they have not been tried on many hosts yet. Try them on a staging copy before you use them on a site you care about.
+**Beta.** The read-only commands (`wp grok health`, read commands run through `wp grok ro`, and `wp grok fingerprint`) have been run on 6 WordPress sites on SpinupWP hosting, and every command completed successfully. Write commands, undo restores, and the local copy push and sync tools have been tested on only one of those sites and on local test copies, not on the other five. Commands, output and file locations may change, and they have not been tried on hosts other than SpinupWP yet. Try them on a staging copy before you use them on a site you care about.
 
 WP-CLI add-on commands that make it safer for an AI assistant, or a person, to work on a WordPress site from the command line. This is an add-on, not a fork of WP-CLI.
 
@@ -166,7 +166,7 @@ A real push needs `--yes`. Start with dry runs.
 
 ## Known limitations
 
-- Beta. Tested on one SpinupWP site with WP-CLI 3 and PHP 8.5 on the command line.
+- Beta. The read-only commands have been run on 6 SpinupWP sites with WP-CLI 3 and PHP 8.5 on the command line. Write commands, undo restores, and push and sync have been tested on only one of them.
 - Read-only mode only covers commands run through WP-CLI.
 - Undo covers the commands listed above, not every write. It does not snapshot `post create`, menus, widgets, users, terms or comments.
 - The local copy tools assume SSH and rsync, a single site (not multisite), and the same table prefix on local and live.
