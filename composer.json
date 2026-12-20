@@ -1,0 +1,15 @@
+{
+  "name": "wilderness-dev/wp-cli-grok",
+  "type": "wp-cli-package",
+  "description": "WP-CLI add-on commands that make WP-CLI safer for an AI to drive: health, read-only mode, undo snapshots, fingerprint for diff/sync.",
+  "license": "GPL-2.0-or-later",
+  "autoload": {
+    "files": [
+      "command.php"
+    ]
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "version": "0.1.0-beta"
+}

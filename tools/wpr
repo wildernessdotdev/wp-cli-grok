@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# wpr <wp args>: run WP-CLI on live over SSH, then move any undo snapshot it made off the server.
+. "$(dirname "$0")/env.sh"
+grok_remote_wp "$@"; rc=$?
+"$(dirname "$0")/undo-offload.sh" >/dev/null
+exit $rc

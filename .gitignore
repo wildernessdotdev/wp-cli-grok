@@ -1,0 +1,11 @@
+tools/grok.env
+.grok-state/
+undo-snapshots/
+reports/
+*.sql
+*.sql.gz
+*.zip
+*.tar
+*.tgz
+__pycache__/
+.DS_Store
