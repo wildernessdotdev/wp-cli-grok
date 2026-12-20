@@ -153,12 +153,14 @@ The local database must already be running. The first pull creates `wp-config.ph
 Push and sync need the `wp grok` commands installed on the live server, because they use `wp grok health`, `wp grok fingerprint` and undo snapshots.
 
 ```bash
-tools/pull.sh --dry-run
-tools/pull.sh
-tools/wpsync.py diff
-tools/push.sh --dry-run
-tools/weekly-pass.sh --dry-run
+bash tools/pull.sh --dry-run
+bash tools/pull.sh
+python3 tools/wpsync.py diff
+bash tools/push.sh --dry-run
+bash tools/weekly-pass.sh --dry-run
 ```
+
+The scripts in `tools/` are committed without the executable bit. Run the shell scripts with `bash` and the Python scripts with `python3`, as above, or make them executable yourself with `chmod +x tools/*.sh tools/*.py tools/wpr`. `tools/pull.sh` and `tools/push.sh` use `bc` only to print how long they took, so install `bc` if you want that timing line.
 
 A real push needs `--yes`. Start with dry runs.
 
